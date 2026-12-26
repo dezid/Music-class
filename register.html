@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration | MUSIC CLASS Manchester</title>
+  <meta name="description" content="Register your interest in Saturday music classes in Manchester: piano, keyboard, lead guitar and bass guitar.">
+  <meta name="theme-color" content="#0d0d0f">
+  <meta property="og:title" content="Student Registration | MUSIC CLASS Manchester">
+  <meta property="og:description" content="Register your interest in Saturday music classes in Manchester: piano, keyboard, lead guitar and bass guitar.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body class="register-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="index.html"><span class="logo-mark"><i class="fa-solid fa-music" aria-hidden="true"></i></span>MUSIC <em>CLASS</em></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#classes">Classes</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a class="btn btn-primary btn-small" href="register.html" aria-current="page">Register Now</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="container register-layout">
+    <aside class="register-aside">
+      <p class="eyebrow">Join the class</p>
+      <h2>Your music story starts here</h2>
+      <ul class="aside-list">
+        <li><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> 02/01/2027</li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i> Saturday, 1:00 PM &ndash; 3:00 PM</li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> The Salvation Army, 71 Grosvenor St, Manchester M13 9UB</li>
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+447856075454">07856075454</a></li>
+      </ul>
+    </aside>
+
+    <section class="form-panel" aria-labelledby="form-title">
+      <h1 id="form-title">STUDENT REGISTRATION FORM</h1>
+      <p>Complete the form below to register your interest in our music classes.</p>
+      <p class="hint">Fields marked <span class="req">*</span> are required.</p>
+      <noscript><p class="status status-error">Please turn on JavaScript to use this form, or call 07856075454.</p></noscript>
+
+      <form id="registration-form" method="post" action="#">
+        <fieldset>
+          <legend><span class="step">1</span> Personal Details</legend>
+          <div class="field-grid">
+            <div class="field full">
+              <label for="studentName">Student Name <span class="req" aria-hidden="true">*</span></label>
+              <input id="studentName" name="studentName" type="text" placeholder="e.g. Ada Johnson" maxlength="100" autocomplete="off" required aria-describedby="studentName-error">
+              <p class="error" id="studentName-error"></p>
+            </div>
+            <div class="field">
+              <label for="gender">Gender</label>
+              <select id="gender" name="gender">
+                <option value="">Select gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Prefer not to say</option>
+              </select>
+              <p class="error"></p>
+            </div>
+            <div class="field">
+              <label for="age">Age <span class="req" aria-hidden="true">*</span></label>
+              <input id="age" name="age" type="number" inputmode="numeric" min="3" max="99" step="1" placeholder="e.g. 9" required aria-describedby="age-error">
+              <p class="error" id="age-error"></p>
+            </div>
+            <div class="field">
+              <label for="parentName">Parent / Guardian Name <span class="req" aria-hidden="true">*</span></label>
+              <input id="parentName" name="parentName" type="text" placeholder="Full name" maxlength="100" autocomplete="name" required aria-describedby="parentName-error">
+              <p class="error" id="parentName-error"></p>
+            </div>
+            <div class="field">
+              <label for="phone">Parent / Guardian Phone Number <span class="req" aria-hidden="true">*</span></label>
+              <input id="phone" name="phone" type="tel" placeholder="e.g. 07123 456789" maxlength="20" autocomplete="tel" required aria-describedby="phone-error">
+              <p class="error" id="phone-error"></p>
+            </div>
+            <div class="field full">
+              <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" maxlength="150" autocomplete="email" required aria-describedby="email-error">
+              <p class="error" id="email-error"></p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="step">2</span> Previous Musical Experience</legend>
+          <fieldset class="plain" aria-describedby="experience-error">
+            <legend>Do you have any previous experience playing musical instruments? <span class="req" aria-hidden="true">*</span></legend>
+            <div class="radio-row">
+              <label class="radio-pill"><input type="radio" name="experience" value="Yes" required><span>Yes</span></label>
+              <label class="radio-pill"><input type="radio" name="experience" value="No"><span>No</span></label>
+            </div>
+            <p class="error" id="experience-error"></p>
+          </fieldset>
+          <div class="conditional" id="experience-fields">
+            <div class="conditional-inner">
+              <div class="field-grid">
+            <div class="field full">
+              <label for="previousInstrument">Which instrument(s) have you played? <span class="req" aria-hidden="true">*</span></label>
+              <input id="previousInstrument" name="previousInstrument" type="text" placeholder="e.g. Keyboard, Drums" maxlength="200" required aria-describedby="previousInstrument-error">
+              <p class="error" id="previousInstrument-error"></p>
+            </div>
+            <div class="field">
+              <label for="duration">How long have you been playing? <span class="req" aria-hidden="true">*</span></label>
+              <input id="duration" name="duration" type="number" inputmode="decimal" min="1" max="99" step="any" placeholder="e.g. 6" required aria-describedby="duration-error">
+              <p class="error" id="duration-error"></p>
+            </div>
+                <div class="field">
+                  <label for="durationUnit">Months or years <span class="req" aria-hidden="true">*</span></label>
+                  <select id="durationUnit" name="durationUnit" required aria-describedby="durationUnit-error">
+                    <option value="">Select</option>
+                    <option>Months</option>
+                    <option>Years</option>
+                  </select>
+                  <p class="error" id="durationUnit-error"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset aria-describedby="instruments-help instruments-error">
+          <legend><span class="step">3</span> Which Instrument Would You Like to Learn?</legend>
+          <p id="instruments-help">Select the instrument(s) you are interested in learning. <span class="req" aria-hidden="true">*</span></p>
+          <div class="choice-grid">
+            <label class="choice-card"><input type="checkbox" name="instruments" value="Piano / Keyboard" aria-describedby="instruments-error"><span><i class="fa-solid fa-music" aria-hidden="true"></i>Piano / Keyboard</span></label>
+            <label class="choice-card"><input type="checkbox" name="instruments" value="Box / Lead Guitar" aria-describedby="instruments-error"><span><i class="fa-solid fa-guitar" aria-hidden="true"></i>Box / Lead Guitar</span></label>
+            <label class="choice-card"><input type="checkbox" name="instruments" value="Bass Guitar" aria-describedby="instruments-error"><span><i class="fa-solid fa-wave-square" aria-hidden="true"></i>Bass Guitar</span></label>
+          </div>
+          <p class="error" id="instruments-error"></p>
+        </fieldset>
+
+        <div class="field consent">
+          <label class="check"><input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+            <span>I confirm that the information provided is accurate and I agree to be contacted regarding music class registration. <span class="req" aria-hidden="true">*</span></span></label>
+          <p class="error" id="consent-error"></p>
+        </div>
+
+        <!-- Spam trap: people never see this; bots tend to fill it in. -->
+        <div class="hp" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+
+        <div class="status" id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+
+        <button class="btn btn-primary btn-block" type="submit" id="submit-btn">
+          <span class="spinner" aria-hidden="true"></span><span class="btn-label">SUBMIT REGISTRATION</span>
+        </button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mark"><i class="fa-solid fa-music" aria-hidden="true"></i></span>MUSIC <em>CLASS</em></a>
+        <p>Friendly music lessons that help young people build skill, confidence and a lasting love of music.</p>
+      </div>
+      <div>
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#classes">Classes</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+447856075454">07856075454</a></p>
+        <address><i class="fa-solid fa-location-dot" aria-hidden="true"></i> The Salvation Army,<br>71 Grosvenor St, Manchester M13 9UB</address>
+      </div>
+    </div>
+    <p class="container copyright">&copy; <span data-year>2026</span> MUSIC CLASS. All rights reserved.</p>
+  </footer>
+</body>
+</html>
