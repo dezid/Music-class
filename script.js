@@ -4,7 +4,7 @@
 'use strict';
 
 /* >>> PASTE YOUR APPS SCRIPT WEB APP URL BELOW (it ends in /exec) <<< */
-const APPS_SCRIPT_URL = 'PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyg8xIwE4TTRsm5UTz_x_eu0Zz1rNvywtnyF6amMKPAGCCI3PW7ie8HfavNne595xdS/exec';
 
 const REQUEST_TIMEOUT_MS = 20000;
 
